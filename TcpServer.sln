@@ -1,0 +1,66 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpServer.AppHost", "TcpServer.AppHost\TcpServer.AppHost.csproj", "{19090228-1FE6-43B0-96E3-8F9EB475A682}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpServer.ServiceDefaults", "TcpServer.ServiceDefaults\TcpServer.ServiceDefaults.csproj", "{C1148BA6-98F8-A10B-C5EC-B0B97AD245A8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tcp.Server", "Tcp.Server\Tcp.Server.csproj", "{BC0FB395-8A10-4758-ABBA-1BD4E6DA7BF2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpClient", "TcpClient\TcpClient.csproj", "{6482C4E6-F48D-42C6-9642-384EC23974D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpClient2", "TcpClient2\TcpClient2.csproj", "{D9D37A7B-CCDC-40D5-9D20-0C39CE295BC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeviceClient", "DeviceClient\DeviceClient.csproj", "{2DC1D6FD-6425-4B83-844C-DB9FF3E51852}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TempService", "TempService\TempService.csproj", "{708423CF-5001-4459-99C8-5CE39C91255F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{19090228-1FE6-43B0-96E3-8F9EB475A682}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19090228-1FE6-43B0-96E3-8F9EB475A682}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19090228-1FE6-43B0-96E3-8F9EB475A682}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19090228-1FE6-43B0-96E3-8F9EB475A682}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1148BA6-98F8-A10B-C5EC-B0B97AD245A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1148BA6-98F8-A10B-C5EC-B0B97AD245A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1148BA6-98F8-A10B-C5EC-B0B97AD245A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1148BA6-98F8-A10B-C5EC-B0B97AD245A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC0FB395-8A10-4758-ABBA-1BD4E6DA7BF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC0FB395-8A10-4758-ABBA-1BD4E6DA7BF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC0FB395-8A10-4758-ABBA-1BD4E6DA7BF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC0FB395-8A10-4758-ABBA-1BD4E6DA7BF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6482C4E6-F48D-42C6-9642-384EC23974D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6482C4E6-F48D-42C6-9642-384EC23974D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6482C4E6-F48D-42C6-9642-384EC23974D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6482C4E6-F48D-42C6-9642-384EC23974D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9D37A7B-CCDC-40D5-9D20-0C39CE295BC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9D37A7B-CCDC-40D5-9D20-0C39CE295BC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9D37A7B-CCDC-40D5-9D20-0C39CE295BC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9D37A7B-CCDC-40D5-9D20-0C39CE295BC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2DC1D6FD-6425-4B83-844C-DB9FF3E51852}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DC1D6FD-6425-4B83-844C-DB9FF3E51852}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DC1D6FD-6425-4B83-844C-DB9FF3E51852}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DC1D6FD-6425-4B83-844C-DB9FF3E51852}.Release|Any CPU.Build.0 = Release|Any CPU
+		{708423CF-5001-4459-99C8-5CE39C91255F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{708423CF-5001-4459-99C8-5CE39C91255F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{708423CF-5001-4459-99C8-5CE39C91255F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{708423CF-5001-4459-99C8-5CE39C91255F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BC0FB395-8A10-4758-ABBA-1BD4E6DA7BF2} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{708423CF-5001-4459-99C8-5CE39C91255F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3924AA32-A365-4130-8756-64CFE8970070}
+	EndGlobalSection
+EndGlobal

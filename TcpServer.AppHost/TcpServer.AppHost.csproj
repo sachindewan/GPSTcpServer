@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Sdk Name="Aspire.AppHost.Sdk" Version="13.1.0" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>e399ea38-7f79-411f-8e44-0e1a0c188bca</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="13.1.0" />
+    <PackageReference Include="Aspire.Hosting.DevTunnels" Version="9.5.0-preview.1.25474.7" />
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="13.1.0" />
+    <PackageReference Include="Aspire.Hosting.Yarp" Version="13.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DeviceClient\DeviceClient.csproj" />
+    <ProjectReference Include="..\Tcp.Server\Tcp.Server.csproj" />
+    <ProjectReference Include="..\TcpClient2\TcpClient2.csproj" />
+    <ProjectReference Include="..\TcpClient\TcpClient.csproj" />
+    <ProjectReference Include="..\TempService\TempService.csproj" />
+  </ItemGroup>
+
+</Project>

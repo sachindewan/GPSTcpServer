@@ -1,0 +1,6 @@
+@Tcp.Server_HostAddress = http://localhost:5123
+
+GET {{Tcp.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
